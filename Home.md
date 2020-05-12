@@ -1,4 +1,4 @@
-Welcome to the Lab-5-Firebase-Part wiki!
+Welcome to the Lesson-5-Firebase-Part wiki!
 
 this android application consists of home,login,signup,forgot password and set profile activities. the app uses firebase authentication for signup and login and firebase real-time database for storing user profile information into database.
 
